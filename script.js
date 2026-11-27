@@ -14,7 +14,7 @@ const KATEGORIJE = {
   video: "Video in animacija",
   innovation: "Inovacije in prototipi"
 };
-const PLACEHOLDER = "assets/projects/placeholder.svg";
+const PLACEHOLDER = "placeholder.svg"; // datoteka je v korenski mapi; ko ustvariš mapo assets/projects, jo lahko premakneš tja in popraviš pot
 
 /* ===== PROJEKTI =====
    Nov projekt dodaš tako, da kopiraš en blok in ga urediš.
@@ -42,7 +42,7 @@ const PROJEKTI = [
     dolgo: ["Zaupni projekt za naročnika. Izvorna koda, poslovni podatki, predloge in dostop do aplikacije niso javni."], galerija: [] },
   { id: "nikolamarinkovic-si", naslov: "nikolamarinkovic.si", kat: "web",
     opis: "Moja osebna spletna stran in strokovni portfelj, ki ga razvijam in vzdržujem samostojno.",
-    tehn: ["HTML", "CSS", "JavaScript", "GitHub Pages"], povezave: [{ t: "Koda na GitHubu", u: "https://github.com/Nikola57ma" }],
+    tehn: ["HTML", "CSS", "JavaScript", "GitHub Pages"], povezave: [{ t: "Koda na GitHubu", u: "https://github.com/Nikola57mar/nikolamarinkovic.si" }],
     slika: "assets/projects/nikolamarinkovic-si.jpg", dolgo: [], galerija: [] },
   { id: "old-pocket-watch", naslov: "The Old Pocket Watch", kat: "video",
     opis: "Animirani kratki film, ustvarjen kot zaključni projekt srednje šole z uporabo programa Blender in multimedijskih orodij.",
