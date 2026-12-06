@@ -46,7 +46,7 @@ const PROJEKTI = [
     slika: "nikolamarinkovic-si.jpg", dolgo: [], galerija: [{ src: "nikolamarinkovic-si-1.jpg", alt: "Spletna stran nikolamarinkovic.si na namizju, tablici in telefonu" }] },
   { id: "old-pocket-watch", naslov: "The Old Pocket Watch", kat: "video",
     opis: "Animirani kratki film, ustvarjen kot zaključni projekt srednje šole z uporabo programa Blender in multimedijskih orodij.",
-    tehn: ["Blender"], povezave: [], slika: "old-pocket-watch.jpg", dolgo: [], galerija: [] },
+    tehn: ["Blender"], povezave: [], slika: "old-pocket-watch.jpg", dolgo: ["Premiera: 13. 5. 2025, Dom kulture Velenje.", "Režija, scenarij, animacija in zvok: Nikola Marinković. Nastopajo: Nikola Marinković, Ema Škruba in Valentin Ozimic. Glasba: Valentin Ozimic. Mentor: Peter Vrčkovnik."], galerija: [{ src: "old-pocket-watch-1.jpg", alt: "Plakat za kratki animirani film The Old Pocket Watch" }, { src: "old-pocket-watch-2.jpg", alt: "Vabilo na premiero filma The Old Pocket Watch" }] },
   { id: "horoskop", naslov: "Horoskop – dvojnost človeške osebnosti", kat: "photo", status: "V izdelavi",
     opis: "Fakultetni fotografski projekt, ki skozi portretno fotografijo, osvetlitev, barve in vizualno simboliko raziskuje pozitivne in negativne osebnostne lastnosti dvanajstih znamenj zodiaka.",
     tehn: [], povezave: [], slika: "horoskop.jpg", dolgo: [], galerija: [] },
@@ -55,7 +55,7 @@ const PROJEKTI = [
     tehn: [], povezave: [], slika: "logo-m.png", alt: "Logotip: črka M, ki se razpre v obraz lisice", dolgo: [], galerija: [] },
   { id: "gates-team", naslov: "Gates Team", kat: "innovation",
     opis: "Inovacijski tekmovalni projekt, ki je vključeval reševanje problemov, razvoj konceptov, predstavitev in izdelavo prototipa.",
-    tehn: [], povezave: [], slika: "gates-team.jpg", dolgo: [/* DODAJ: podrobnejši opis */], galerija: [] }
+    tehn: [], povezave: [{ t: "Poglej prototip v Figmi", u: "https://www.figma.com/proto/YXroyJyU0chLooTEpjZN9Y/Untitled?node-id=3-19&starting-point-node-id=3%3A19&t=yYrofIa0vIevQWSC-1" }], slika: "gates-team.jpg", dolgo: ["Prototip mobilne aplikacije PARK200 za trajnostno parkiranje v Novi Gorici."], galerija: [{ src: "gates-team-1.jpg", alt: "Prototip aplikacije PARK200: začetni zaslon" }] }
 ];
 
 /* ===== LOGIKA ===== */
@@ -95,15 +95,17 @@ function odpri(id, gumb) {
   const p = seznam.find(x => x.id === id);
   if (!p) return;
   zadnjiGumb = gumb || null;
+  const vizual = p.galerija.length
+    ? `<div class="gallery">${p.galerija.map(g => `<img src="${g.src}" alt="${g.alt || ""}">`).join("")}</div>`
+    : `<div class="m-thumb${p.logo ? " m-thumb--logo" : ""}">${slikaHtml(p, false)}</div>`;
   vsebina.innerHTML = `
-    <div class="m-thumb${p.logo ? " m-thumb--logo" : ""}">${slikaHtml(p, false)}</div>
+    ${vizual}
     <p class="cat">${KATEGORIJE[p.kat]}${p.status ? ` <span class="badge">${p.status}</span>` : ""}${p.zaupno ? ' <span class="badge">Zaupno</span>' : ""}</p>
     <h2 id="m-naslov">${p.naslov}</h2>
     <p>${p.opis}</p>
     ${p.dolgo.map(o => `<p>${o}</p>`).join("")}
     ${p.tehn.length ? `<h3>Uporabljene tehnologije</h3><ul class="tags">${p.tehn.map(t => `<li>${t}</li>`).join("")}</ul>` : ""}
-    ${p.povezave.length ? `<p class="actions">${p.povezave.map(l => `<a class="btn" href="${l.u}" target="_blank" rel="noopener">${l.t}</a>`).join("")}</p>` : ""}
-    ${p.galerija.length ? `<div class="gallery">${p.galerija.map(g => `<img src="${g.src}" alt="${g.alt || ""}" loading="lazy">`).join("")}</div>` : ""}`;
+    ${p.povezave.length ? `<p class="actions">${p.povezave.map(l => `<a class="btn" href="${l.u}" target="_blank" rel="noopener">${l.t}</a>`).join("")}</p>` : ""}`;
   if (!modal.open) modal.showModal();
   modal.scrollTop = 0;
   history.replaceState(null, "", "#projekt-" + id);

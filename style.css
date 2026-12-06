@@ -212,3 +212,12 @@ footer { text-align: center; }
   .reveal { opacity: 1; transform: none; }
 }
 @media (max-width: 36rem) { .filters button { font-size: .9rem; padding: .45rem .7rem; } dialog { padding: 1rem; } }
+
+/* v5: popravki podrobnosti */
+.m-thumb.m-thumb--logo { background: #efebd8; }
+.m-thumb.m-thumb--logo img { object-fit: contain; padding: 1.25rem; }
+dialog .gallery { margin: 0 0 1.25rem; }
+.gallery img { border: 1px solid rgba(212,175,55,.25); }
+
+/* v6: pokončne slike (plakati, zasloni telefona) */
+.gallery img { width: auto; max-width: 100%; max-height: 75vh; margin: 0 auto; }
