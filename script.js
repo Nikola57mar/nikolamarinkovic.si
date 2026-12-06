@@ -41,7 +41,7 @@ const PROJEKTI = [
     tehn: [], povezave: [], slika: "predracuni.jpg",
     dolgo: ["Zaupni projekt za naročnika. Izvorna koda, poslovni podatki in dostop do aplikacije niso javni. Posnetek zaslona prikazuje prazen obrazec z vzorčnimi vnosi."], galerija: [{ src: "predracuni-1.jpg", alt: "Obrazec za izdelavo predračuna s pregledom zneska (prazen primer)" }] },
   { id: "nikolamarinkovic-si", naslov: "nikolamarinkovic.si", kat: "web",
-    opis: "Moja osebna spletna stran in strokovni portfelj, ki ga razvijam in vzdržujem samostojno.",
+    opis: "Moja osebna spletna stran in strokovni portfolio, ki ga razvijam in vzdržujem samostojno.",
     tehn: ["HTML", "CSS", "JavaScript", "GitHub Pages"], povezave: [{ t: "Koda na GitHubu", u: "https://github.com/Nikola57mar/nikolamarinkovic.si" }],
     slika: "nikolamarinkovic-si.jpg", dolgo: [], galerija: [{ src: "nikolamarinkovic-si-1.jpg", alt: "Spletna stran nikolamarinkovic.si na namizju, tablici in telefonu" }] },
   { id: "old-pocket-watch", naslov: "The Old Pocket Watch", kat: "video",
