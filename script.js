@@ -19,43 +19,43 @@ const PLACEHOLDER = "placeholder.svg"; // datoteka je v korenski mapi; ko ustvar
 /* ===== PROJEKTI =====
    Nov projekt dodaš tako, da kopiraš en blok in ga urediš.
    slika: pot do sličice (če datoteke ni, se prikaže placeholder).
-   galerija: seznam posnetkov zaslona, npr. [{src:"assets/screenshots/blagajna-1.jpg", alt:"Opis"}]
+   galerija: seznam posnetkov zaslona, npr. [{src:"blagajna-1.jpg", alt:"Opis"}]
    dolgo: dodatni odstavki za podrobnosti. */
 const PROJEKTI = [
   { id: "blagajna", naslov: "Blagajna", kat: "software",
     opis: "Poslovna aplikacija v PHP in MySQL z upravljanjem izdelkov in kategorij, uporabniškimi vlogami, popusti in izdelavo ponudb v obliki PDF.",
-    tehn: ["PHP", "MySQL"], povezave: [], slika: "assets/projects/blagajna.jpg", dolgo: [], galerija: [{ src: "assets/screenshots/blagajna-1.jpg", alt: "Zaslon aplikacije Blagajna: izpis predračuna, kategorije in izdelki" }] },
+    tehn: ["PHP", "MySQL"], povezave: [], slika: "blagajna.jpg", dolgo: [], galerija: [{ src: "blagajna-1.jpg", alt: "Zaslon aplikacije Blagajna: izpis predračuna, kategorije in izdelki" }] },
   { id: "domovi-za-ostarele", naslov: "Domovi za ostarele", kat: "software",
     opis: "Namizna aplikacija v Javi za upravljanje in pregledovanje domov za ostarele ter njihovih storitev, z uporabniškimi računi, administratorskimi funkcijami in povezavo s podatkovno bazo.",
     tehn: ["Java", "Podatkovna baza"], povezave: [{ t: "Koda na GitHubu", u: "https://github.com/Nikola57ma/SchoolProject" }],
-    slika: "assets/projects/domovi-za-ostarele.jpg", dolgo: [], galerija: [{ src: "assets/screenshots/domovi-za-ostarele-1.jpg", alt: "Aplikacija Domovi za ostarele: seznam domov ter komentarji in storitve izbranega doma" }] },
+    slika: "domovi-za-ostarele.jpg", dolgo: [], galerija: [{ src: "domovi-za-ostarele-1.jpg", alt: "Aplikacija Domovi za ostarele: seznam domov ter komentarji in storitve izbranega doma" }] },
   { id: "napake-na-cestah", naslov: "Sistem za evidentiranje napak na cestah", kat: "software",
     opis: "Digitalna rešitev za beleženje in označevanje cestnih poškodb ter težav na infrastrukturi.",
-    tehn: [], povezave: [], slika: "assets/projects/napake-na-cestah.jpg", dolgo: [/* DODAJ: podrobnejši opis, tehnologije */], galerija: [] },
+    tehn: [], povezave: [], slika: "napake-na-cestah.jpg", dolgo: [/* DODAJ: podrobnejši opis, tehnologije */], galerija: [] },
   { id: "dzems-plesk", naslov: "Džems Plesk – spletna stran", kat: "web",
     opis: "Poslovna spletna stran, izdelana za podjetje Džems Plesk.",
     tehn: ["HTML", "CSS", "JavaScript"], povezave: [{ t: "Obišči spletno stran", u: "https://dzemsplesk.eu" }],
-    slika: "assets/projects/dzems-plesk.jpg", dolgo: [], galerija: [{ src: "assets/screenshots/dzems-plesk-1.jpg", alt: "Spletna stran Džems Plesk na namizju, tablici in telefonu" }] },
+    slika: "dzems-plesk.jpg", dolgo: [], galerija: [{ src: "dzems-plesk-1.jpg", alt: "Spletna stran Džems Plesk na namizju, tablici in telefonu" }] },
   { id: "predracuni", naslov: "Sistem za izdelavo predračunov", kat: "software", zaupno: true,
     opis: "Namenska poslovna aplikacija za izdelavo, upravljanje, iskanje in arhiviranje predračunov.",
-    tehn: [], povezave: [], slika: "assets/projects/predracuni.jpg",
-    dolgo: ["Zaupni projekt za naročnika. Izvorna koda, poslovni podatki in dostop do aplikacije niso javni. Posnetek zaslona prikazuje prazen obrazec z vzorčnimi vnosi."], galerija: [{ src: "assets/screenshots/predracuni-1.jpg", alt: "Obrazec za izdelavo predračuna s pregledom zneska (prazen primer)" }] },
+    tehn: [], povezave: [], slika: "predracuni.jpg",
+    dolgo: ["Zaupni projekt za naročnika. Izvorna koda, poslovni podatki in dostop do aplikacije niso javni. Posnetek zaslona prikazuje prazen obrazec z vzorčnimi vnosi."], galerija: [{ src: "predracuni-1.jpg", alt: "Obrazec za izdelavo predračuna s pregledom zneska (prazen primer)" }] },
   { id: "nikolamarinkovic-si", naslov: "nikolamarinkovic.si", kat: "web",
     opis: "Moja osebna spletna stran in strokovni portfelj, ki ga razvijam in vzdržujem samostojno.",
     tehn: ["HTML", "CSS", "JavaScript", "GitHub Pages"], povezave: [{ t: "Koda na GitHubu", u: "https://github.com/Nikola57mar/nikolamarinkovic.si" }],
-    slika: "assets/projects/nikolamarinkovic-si.jpg", dolgo: [], galerija: [{ src: "assets/screenshots/nikolamarinkovic-si-1.jpg", alt: "Spletna stran nikolamarinkovic.si na namizju, tablici in telefonu" }] },
+    slika: "nikolamarinkovic-si.jpg", dolgo: [], galerija: [{ src: "nikolamarinkovic-si-1.jpg", alt: "Spletna stran nikolamarinkovic.si na namizju, tablici in telefonu" }] },
   { id: "old-pocket-watch", naslov: "The Old Pocket Watch", kat: "video",
     opis: "Animirani kratki film, ustvarjen kot zaključni projekt srednje šole z uporabo programa Blender in multimedijskih orodij.",
-    tehn: ["Blender"], povezave: [], slika: "assets/projects/old-pocket-watch.jpg", dolgo: [], galerija: [] },
+    tehn: ["Blender"], povezave: [], slika: "old-pocket-watch.jpg", dolgo: [], galerija: [] },
   { id: "horoskop", naslov: "Horoskop – dvojnost človeške osebnosti", kat: "photo", status: "V izdelavi",
     opis: "Fakultetni fotografski projekt, ki skozi portretno fotografijo, osvetlitev, barve in vizualno simboliko raziskuje pozitivne in negativne osebnostne lastnosti dvanajstih znamenj zodiaka.",
-    tehn: [], povezave: [], slika: "assets/projects/horoskop.jpg", dolgo: [], galerija: [] },
+    tehn: [], povezave: [], slika: "horoskop.jpg", dolgo: [], galerija: [] },
   { id: "osebni-logotip", naslov: "Osebni logotip", kat: "graphic", logo: true,
     opis: "Črka M, ki se razpre v obraz lisice. Minimalističen znak, zasnovan kot podpis mojih projektov.",
     tehn: [], povezave: [], slika: "logo-m.png", alt: "Logotip: črka M, ki se razpre v obraz lisice", dolgo: [], galerija: [] },
   { id: "gates-team", naslov: "Gates Team", kat: "innovation",
     opis: "Inovacijski tekmovalni projekt, ki je vključeval reševanje problemov, razvoj konceptov, predstavitev in izdelavo prototipa.",
-    tehn: [], povezave: [], slika: "assets/projects/gates-team.jpg", dolgo: [/* DODAJ: podrobnejši opis */], galerija: [] }
+    tehn: [], povezave: [], slika: "gates-team.jpg", dolgo: [/* DODAJ: podrobnejši opis */], galerija: [] }
 ];
 
 /* ===== LOGIKA ===== */
